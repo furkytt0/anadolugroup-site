@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anadolu Group | İletişim</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- === ZORUNLU ÜST UYARI ALANI === -->
+    <div class="ust-uyari">
+        Bu site Web Tasarım dersi kapsamında yapılmıştır ve sitedeki bilgilerin geçerliliği yoktur.
+    </div>
+
+    <!-- === HEADER / NAVIGASYON === -->
+    <header>
+        <div class="container header-container">
+            <div class="logo">
+                <img src="images/logo.png" alt="Anadolu Group Logo">
+            </div>
+            <nav class="navbar">
+                <ul class="nav-menu">
+                    <li><a href="index.html">Ana Sayfa</a></li>
+                    <li><a href="hakkimizda.html">Hakkımızda</a></li>
+                    <li><a href="hizmetlerimiz.html">Hizmetlerimiz</a></li>
+                    <li><a href="kurumsal-yonetim.html">Kurumsal Yönetim</a></li>
+                    <li><a href="iletisim.html" class="active">İletişim</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- === SAYFA BAŞLIĞI === -->
+    <section class="page-header">
+        <div class="container">
+            <h1>İletişim</h1>
+        </div>
+    </section>
+
+    <!-- === İLETİŞİM İÇERİĞİ === -->
+    <section class="contact-content">
+        <div class="container">
+            <div class="contact-grid">
+                <!-- Sol Taraf: İletişim Bilgileri -->
+                <div class="contact-info">
+                    <h2>Bize Ulaşın</h2>
+                    <p><strong>🏢 Adres:</strong> Anadolu Group Genel Merkez, İstanbul, Türkiye</p>
+                    <p><strong>📞 Telefon:</strong> +90 (212) 555 00 00</p>
+                    <p><strong>✉️ E-posta:</strong> info@anadolugroup.com.tr</p>
+                    <p><strong>🕐 Çalışma Saatleri:</strong> 09:00 - 18:00 (Hafta içi)</p>
+                    
+                    <div class="contact-image">
+                        <img src="images/contact.jpg" alt="Anadolu Group Ofis">
+                    </div>
+                </div>
+
+                <!-- Sağ Taraf: İletişim Formu -->
+                <div class="contact-form">
+                    <h3>Mesaj Gönder</h3>
+                    <form id="contactForm" action="#" method="POST">
+                        <div class="form-group">
+                            <label for="name">👤 Ad Soyad *</label>
+                            <input type="text" id="name" name="name" placeholder="Adınızı ve soyadınızı giriniz" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">📧 E-posta</label>
+                            <input type="email" id="email" name="email" placeholder="E-posta adresinizi giriniz">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="phone">📱 Telefon</label>
+                            <input type="tel" id="phone" name="phone" placeholder="Telefon numaranızı giriniz">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="subject">📌 Konu</label>
+                            <select id="subject" name="subject">
+                                <option value="">Konu Seçiniz</option>
+                                <option value="genel">Genel Bilgi</option>
+                                <option value="yatirimci">Yatırımcı İlişkileri</option>
+                                <option value="kariyer">Kariyer</option>
+                                <option value="diger">Diğer</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">💬 Mesajınız *</label>
+                            <textarea id="message" name="message" rows="5" placeholder="Mesajınızı yazınız..." required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn">📨 Gönder</button>
+                    </form>
+                    
+                    <!-- JavaScript ile mesaj gösterme alanı -->
+                    <div id="formMessage" class="form-message"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- === FOOTER === -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Anadolu Group Holding. Tüm hakları saklıdır.</p>
+            <p>Bu site eğitim amaçlıdır.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
